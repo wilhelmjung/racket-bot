@@ -1,0 +1,12 @@
+# 敏感配置（含 API 密钥）
+.env
+my.env
+
+# 聊天历史（个人数据）
+chat-history.jsonl
+
+# macOS
+.DS_Store
+
+# Racket 编译缓存
+compiled/
